@@ -61,3 +61,7 @@ The card displays:
 - Working with CSS custom properties
 - Flexbox for layout alignment
 - Responsive design basics (mobile vs desktop images)
+
+## 👨‍💻 Author
+
+**Vighnaraj Kakade**  
